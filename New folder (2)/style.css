@@ -1,0 +1,30 @@
+#result div {
+  margin-bottom: 5px;
+  font-family: monospace;
+  padding: 4px;
+  border-left: 4px solid transparent;
+}
+
+#result .error {
+  color: red;
+  border-color: red;
+  background: #ffe5e5;
+}
+
+#result .warning {
+  color: orange;
+  border-color: orange;
+  background: #fff7e5;
+}
+
+#result .hint {
+  color: blue;
+  border-color: blue;
+  background: #e5f0ff;
+}
+
+#result .success {
+  color: green;
+  border-color: green;
+  background: #e5ffe5;
+}
